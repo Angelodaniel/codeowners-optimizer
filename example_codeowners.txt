@@ -1,0 +1,32 @@
+# This is a sample CODEOWNERS file that demonstrates common ordering issues
+# The current order is NOT optimal for Sentry evaluation
+
+# General patterns (should come first)
+* @general-team
+
+# Specific file patterns (should come last)
+src/components/Button.tsx @frontend-team
+src/components/Button.test.tsx @frontend-team
+
+# Directory patterns
+src/components/ @frontend-team
+src/api/ @backend-team
+src/ @full-stack-team
+
+# File extension patterns
+*.tsx @frontend-team
+*.ts @frontend-team
+*.py @backend-team
+*.js @frontend-team
+
+# Very specific patterns (should come last)
+src/components/ui/Button.tsx @ui-team
+src/api/v1/users.py @users-team
+
+# Negated patterns
+!*.log @devops-team
+!temp/ @devops-team
+
+# Root level files
+README.md @docs-team
+package.json @frontend-team
